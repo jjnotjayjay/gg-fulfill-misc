@@ -1,0 +1,2 @@
+orderNumber,orderId,orderStatus,storeName,action,result,ruleName,totalQuantity,effectiveTags,tagsToAdd,currentWeightOz,targetWeightOz,currentDimensions,targetDimensions,notes
+15175,1062942520,awaiting_shipment,Tappi,update,updated,Tappi 12x9x6 - Big Books (4-6 items),5,Tappi-BigBook | Tappi-Book | Tappi-Pen,Tappi-BigBook | Tappi-Book | Tappi-Pen,91.4,92.9,,12x9x6,

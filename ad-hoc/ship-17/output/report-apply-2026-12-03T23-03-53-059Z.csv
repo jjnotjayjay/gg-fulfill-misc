@@ -1,0 +1,2 @@
+orderNumber,orderId,orderStatus,storeName,action,result,ruleName,totalQuantity,effectiveTags,tagsToAdd,currentWeightOz,targetWeightOz,currentDimensions,targetDimensions,notes
+15174,1062942517,awaiting_shipment,Tappi,update,updated,Tappi 12x12x4 - Preschooler (1-2 items),1,Tappi-Preschooler,Tappi-Preschooler,112,95.7,12x12x4,12x12x4,

@@ -1,0 +1,4 @@
+orderNumber,orderId,orderStatus,storeName,action,result,ruleName,totalQuantity,effectiveTags,tagsToAdd,currentWeightOz,targetWeightOz,currentDimensions,targetDimensions,notes
+12835,1063599164,on_hold,Tappi,update,,Tappi 9x9x4 - Books (1-3 items),1,Tappi-Book,Tappi-Book,14.4,19.4,9x9x4,9x9x4,
+12907,1063593970,on_hold,Tappi,update,,Tappi 9x9x4 - Books (1-3 items),1,Tappi-Book,Tappi-Book,14.4,19.4,9x9x4,9x9x4,
+12910,1063527123,on_hold,Tappi,update,,Tappi 9x9x4 - Books (1-3 items),1,Tappi-Book,Tappi-Book,14.4,19.4,9x9x4,9x9x4,

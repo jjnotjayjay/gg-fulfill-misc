@@ -1,0 +1,134 @@
+Mode: apply
+Fetched 1458 orders, evaluating 1458
+Product weights and tags used for evaluation:
+┌─────────┬────────────────────────────┬──────────┬─────────────────────┐
+│ (index) │ sku                        │ weightOz │ tags                │
+├─────────┼────────────────────────────┼──────────┼─────────────────────┤
+│ 0       │ 'BOOK-123-V1'              │ 29.3     │ 'Tappi-BigBook'     │
+│ 1       │ 'BOOK-ABC-V1'              │ 33.7     │ 'Tappi-BigBook'     │
+│ 2       │ 'BOOK-ANIMAL-V1'           │ 17.5     │ 'Tappi-Book'        │
+│ 3       │ 'BOOK-CHRISTMAS-V1'        │ 11.3     │ 'Tappi-Book'        │
+│ 4       │ 'BOOK-COLORS-V1'           │ 14.4     │ 'Tappi-Book'        │
+│ 5       │ 'BOOK-DESSERTSHOP-V1'      │ 12.3     │ 'Tappi-Book'        │
+│ 6       │ 'BOOK-DOWNBYBAY-V1'        │ 14.3     │ 'Tappi-Book'        │
+│ 7       │ 'BOOK-HOME-V1'             │ 13.9     │ 'Tappi-Book'        │
+│ 8       │ 'BOOK-LOOKFIND1-V1'        │ 16.8     │ 'Tappi-BigBook'     │
+│ 9       │ 'BOOK-LOOKFINDWORLD-V1'    │ 16.6     │ 'Tappi-BigBook'     │
+│ 10      │ 'BOOK-OLLIE-V1'            │ 15.4     │ 'Tappi-Book'        │
+│ 11      │ 'BOOK-OLLIEFEELINGS-V1'    │ 11.9     │ 'Tappi-Book'        │
+│ 12      │ 'BOOK-SHAPES-V1'           │ 14.9     │ 'Tappi-Book'        │
+│ 13      │ 'BOOK-VEHICLE-V1'          │ 15.1     │ 'Tappi-Book'        │
+│ 14      │ 'BOOK-WHEELS-V1'           │ 11.3     │ 'Tappi-Book'        │
+│ 15      │ 'GAME-ABCFLASHCARDS-V1'    │ 18.8     │ 'Tappi-Book'        │
+│ 16      │ 'LANG-MA-123-V1'           │ 0.4      │ 'Tappi-Lang'        │
+│ 17      │ 'LANG-MA-ANIMAL-V1'        │ 0.4      │ 'Tappi-Lang'        │
+│ 18      │ 'LANG-MA-HOME-V1'          │ null     │ ''                  │
+│ 19      │ 'LANG-MA-LOOKFIND1-V1'     │ 0.4      │ 'Tappi-Lang'        │
+│ 20      │ 'LANG-MA-MUSIC-V1'         │ 0.4      │ 'Tappi-Lang'        │
+│ 21      │ 'LANG-MA-VEHICLE-V1'       │ 0.4      │ 'Tappi-Lang'        │
+│ 22      │ 'LANG-SP-123-V1'           │ 0.4      │ 'Tappi-Lang'        │
+│ 23      │ 'LANG-SP-ANIMAL-V1'        │ 0.4      │ 'Tappi-Lang'        │
+│ 24      │ 'LANG-SP-HOME-V1'          │ null     │ ''                  │
+│ 25      │ 'LANG-SP-LOOKFIND1-V1'     │ 0.4      │ 'Tappi-Lang'        │
+│ 26      │ 'LANG-SP-MUSIC-V1'         │ 0.4      │ 'Tappi-Lang'        │
+│ 27      │ 'LANG-SP-VEHICLE-V1'       │ 0.4      │ 'Tappi-Lang'        │
+│ 28      │ 'PEN-TAPPI-V1'             │ 7.5      │ 'Tappi-Pen'         │
+│ 29      │ 'PUZZLE-RESCUEVEHICLES-V1' │ 13.8     │ 'Tappi-Book'        │
+│ 30      │ 'SET-PRESCHOOLER-V1'       │ 88.7     │ 'Tappi-Preschooler' │
+│ 31      │ 'SET-STARTER-V1'           │ 60.1     │ 'Tappi-Starter'     │
+└─────────┴────────────────────────────┴──────────┴─────────────────────┘
+Applying 1358 of 1358 updates (backup: /Users/jj/gg-fulfill-misc/ad-hoc/ship-17/output/backup-2026-12-03T23-11-11-270Z.jsonl)
+[1/1358] Updated order 13862
+[2/1358] Updated order 13864
+[3/1358] Updated order 13865
+[4/1358] Updated order 13867
+[5/1358] Updated order 13868
+[6/1358] Updated order 13871
+[7/1358] Updated order 13873
+[8/1358] Updated order 13875
+[9/1358] Updated order 13876
+[10/1358] Updated order 13877
+[11/1358] Updated order 13878
+[12/1358] Updated order 13881
+[13/1358] Updated order 13883
+[14/1358] Updated order 13885
+[15/1358] Updated order 13886
+[16/1358] Updated order 13898
+[17/1358] Updated order 13900
+[18/1358] Updated order 13910
+[19/1358] Updated order 13912
+[20/1358] Updated order 13913
+[21/1358] Updated order 13916
+[22/1358] Updated order 13918
+[23/1358] Updated order 13919
+[24/1358] Updated order 13921
+[25/1358] Updated order 13922
+[26/1358] Updated order 13924
+[27/1358] Updated order 13925
+[28/1358] Updated order 13926
+[29/1358] Updated order 13929
+[30/1358] Updated order 13931
+[31/1358] Updated order 13932
+[32/1358] Updated order 13935
+[33/1358] Updated order 13938
+[34/1358] Updated order 13940
+[35/1358] Updated order 13941
+[36/1358] Updated order 13943
+[37/1358] Updated order 13944
+[38/1358] Updated order 13945
+[39/1358] Updated order 13946
+[40/1358] Updated order 13949
+[41/1358] Updated order 13950
+[42/1358] Updated order 13952
+[43/1358] Updated order 13954
+[44/1358] Updated order 13955
+[45/1358] Updated order 13956
+[46/1358] Updated order 13957
+[47/1358] Updated order 13958
+[48/1358] Updated order 13963
+[49/1358] Updated order 13965
+[50/1358] Updated order 13966
+[51/1358] Updated order 13969
+[52/1358] Updated order 13970
+[53/1358] Updated order 13971
+[54/1358] Updated order 13972
+[55/1358] Updated order 13973
+[56/1358] Updated order 13974
+[57/1358] Updated order 13975
+[58/1358] Updated order 13976
+[59/1358] Updated order 13978
+[60/1358] Updated order 13979
+[61/1358] Updated order 13980
+[62/1358] Updated order 13982
+[63/1358] Updated order 13985
+Order 13986 failed verification: weight is 64, expected 57.4; dimensions are 9x9x4, expected 9x9x6; orderStatus changed (awaiting_shipment -> shipped). Stopping.
+Summary:
+┌───────────────────────────────┬────────┐
+│ (index)                       │ Values │
+├───────────────────────────────┼────────┤
+│ unchanged                     │ 88     │
+│ update -> updated             │ 58     │
+│ add_tags -> updated           │ 5      │
+│ update -> verification_failed │ 1      │
+│ update                        │ 1185   │
+│ add_tags                      │ 109    │
+│ skip_unresolved_items         │ 12     │
+└───────────────────────────────┴────────┘
+Changes by rule:
+┌──────────────────────────────────────────────────┬────────┐
+│ (index)                                          │ Values │
+├──────────────────────────────────────────────────┼────────┤
+│ Tappi 12x9x6 - Big Books (4-6 items) [update]    │ 172    │
+│ Tappi 9x9x6 - Books (4-6 items) [update]         │ 44     │
+│ Tappi 12x9x4 - Big Books (1-3 items) [update]    │ 151    │
+│ Tappi 9x9x4 - Books (1-3 items) [update]         │ 171    │
+│ Tappi 12x12x6 - Preschooler (3-6 items) [update] │ 156    │
+│ (no rule) [add_tags]                             │ 114    │
+│ Tappi 12x10x4 - Starter (1-2 items) [update]     │ 81     │
+│ Tappi 12x10x4 - Starter (3-6 items) [update]     │ 7      │
+│ Tappi 12x12x4 - Preschooler (1-2 items) [update] │ 440    │
+│ Tappi 12x12x6 - Preschooler & Starter [update]   │ 1      │
+│ Tappi 8x6x3 - Pen Only [update]                  │ 18     │
+│ Tappi 15x11x1 - Lang (1 or more) [update]        │ 3      │
+└──────────────────────────────────────────────────┴────────┘
+Report written to /Users/jj/gg-fulfill-misc/ad-hoc/ship-17/output/report-apply-2026-12-03T23-11-11-270Z.csv
